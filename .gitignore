@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# Build artifacts
+build/
+*.hex
+*.elf
+*.exe
+*.o
+*.out
+# Autodesk Inventor backups
+OldVersions/
+*.bak
+# Proteus
+Project Backups/
+*.workspace
